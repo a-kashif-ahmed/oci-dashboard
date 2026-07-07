@@ -5,11 +5,11 @@ export default {
     extend: {
       colors: {
   console: {
-    bg: "#F5F5F5",
-    panel: "#393E46",
-    border: "#4B525C",
-    accent: "#00ADB5",
-    cyan: "#00ADB5",
+    bg: "#0B0909",
+    panel: "#2E4540",
+    border: "#3F5A54",
+    accent: "#B5B9F0",
+    cyan: "#408175",
     text: "#EEEEEE",
   },
 },
